@@ -1,6 +1,6 @@
 @{
     RootModule      = 'PSMSI.dll'
-    ModuleVersion   = '1.0.0'
+    ModuleVersion   = '2026.2.1'
     GUID            = '7de0af83-c438-4252-9f5d-b7d4409b152e'
     Author          = 'Adam Driscoll'
     CompanyName     = 'Ironman Software'
